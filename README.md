@@ -1,16 +1,23 @@
 # Kaggle
 
-Análise exploratória e modelos de classificação para o dataset [Heart Failure Prediction](https://www.kaggle.com/datasets/fedesoriano/heart-failure-prediction) (fedesoriano), além de uma análise do Student Depression Detection Dataset.
+Análises exploratórias e modelos de classificação, com uma pasta por dataset.
 
 ## Estrutura
 
-| Caminho | Conteúdo |
+| Pasta | Dataset | Conteúdo |
+|---|---|---|
+| [heart/](heart/) | [Heart Failure Prediction](https://www.kaggle.com/datasets/fedesoriano/heart-failure-prediction) (fedesoriano) | dados, notebooks, scripts, modelos e [dicionário de dados](heart/docs/dicionario_de_dados.md) |
+| [student_depression/](student_depression/) | Student Depression Detection Dataset | notebook |
+
+Dentro de cada pasta, quando houver:
+
+| Subpasta | Conteúdo |
 |---|---|
-| [data/](data/) | `heart.csv` |
-| [src/](src/) | download dos dados e treino dos modelos |
-| [notebooks/](notebooks/) | análises e resultados |
-| [models/](models/) | modelos treinados (`.joblib`) |
-| [docs/](docs/) | [dicionário de dados](docs/dicionario_de_dados.md) |
+| `data/` | tabelas e outros arquivos de dados |
+| `notebooks/` | análises e resultados |
+| `src/` | scripts |
+| `models/` | modelos treinados (`.joblib`) |
+| `docs/` | documentação |
 
 ## Como rodar
 
@@ -20,17 +27,17 @@ Testado com Python 3.14.
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-python src/treino_modelo.py    # árvore de decisão
-python src/treino_xgboost.py   # XGBoost
+python heart/src/treino_modelo.py      # árvore de decisão
+python heart/src/treino_xgboost.py     # XGBoost
 ```
 
-Rode os notebooks a partir da pasta `notebooks/`.
+Rode cada notebook a partir da pasta `notebooks/` em que ele está.
 
 | Notebook | Conteúdo |
 |---|---|
-| `distribuicao_heart.ipynb` | distribuições do Heart Failure Prediction |
-| `resultados_arvore.ipynb` | resultados da árvore de decisão |
-| `comparacao_modelos.ipynb` | árvore de decisão × XGBoost |
-| `distribuicao_dados.ipynb` | distribuições do Student Depression Detection Dataset |
+| [distribuicao_heart.ipynb](heart/notebooks/distribuicao_heart.ipynb) | distribuições do Heart Failure Prediction |
+| [resultados_arvore.ipynb](heart/notebooks/resultados_arvore.ipynb) | resultados da árvore de decisão |
+| [comparacao_modelos.ipynb](heart/notebooks/comparacao_modelos.ipynb) | árvore de decisão × XGBoost |
+| [distribuicao_dados.ipynb](student_depression/notebooks/distribuicao_dados.ipynb) | distribuições do Student Depression Detection Dataset |
 
-O CSV do Student Depression não está no repositório. Para rodar `distribuicao_dados.ipynb`, coloque-o em `data/Student Depression Detection Dataset/Student_Depression_Dataset.csv`.
+O CSV do Student Depression não está no repositório. Para rodar o notebook, coloque-o em `student_depression/data/Student_Depression_Dataset.csv`.
