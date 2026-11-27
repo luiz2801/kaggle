@@ -29,6 +29,7 @@ source .venv/bin/activate
 pip install -r requirements.txt
 python heart/src/treino_modelo.py      # árvore de decisão
 python heart/src/treino_xgboost.py     # XGBoost
+python fifa21/src/preparar_fifa21.py   # separa o FIFA 21 em goleiros e jogadores de linha
 ```
 
 Rode cada notebook a partir da pasta `notebooks/` em que ele está.
