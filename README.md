@@ -7,6 +7,7 @@ Análises exploratórias e modelos de classificação, com uma pasta por dataset
 | Pasta | Dataset | Conteúdo |
 |---|---|---|
 | [heart/](heart/) | [Heart Failure Prediction](https://www.kaggle.com/datasets/fedesoriano/heart-failure-prediction) (fedesoriano) | dados, notebooks, scripts, modelos e [dicionário de dados](heart/docs/dicionario_de_dados.md) |
+| [fifa21/](fifa21/) | FIFA 21 | dados, notebooks, scripts e [dicionário de dados](fifa21/docs/dicionario_fifa21.md) |
 | [student_depression/](student_depression/) | Student Depression Detection Dataset | notebook |
 
 Dentro de cada pasta, quando houver:
