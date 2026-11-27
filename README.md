@@ -39,6 +39,9 @@ Rode cada notebook a partir da pasta `notebooks/` em que ele está.
 | [distribuicao_heart.ipynb](heart/notebooks/distribuicao_heart.ipynb) | distribuições do Heart Failure Prediction |
 | [resultados_arvore.ipynb](heart/notebooks/resultados_arvore.ipynb) | resultados da árvore de decisão |
 | [comparacao_modelos.ipynb](heart/notebooks/comparacao_modelos.ipynb) | árvore de decisão × XGBoost |
+| [distribuicao_fifa21.ipynb](fifa21/notebooks/distribuicao_fifa21.ipynb) | distribuições interativas dos jogadores do FIFA 21 |
+| [goleiros_fifa21.ipynb](fifa21/notebooks/goleiros_fifa21.ipynb) | distribuições dos goleiros do FIFA 21 |
+| [jogadores_linha_fifa21.ipynb](fifa21/notebooks/jogadores_linha_fifa21.ipynb) | distribuições dos jogadores de linha do FIFA 21 |
 | [distribuicao_dados.ipynb](student_depression/notebooks/distribuicao_dados.ipynb) | distribuições do Student Depression Detection Dataset |
 
 O CSV do Student Depression não está no repositório. Para rodar o notebook, coloque-o em `student_depression/data/Student_Depression_Dataset.csv`.
