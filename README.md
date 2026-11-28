@@ -46,6 +46,7 @@ Rode cada notebook a partir da pasta `notebooks/` em que ele está.
 | [jogadores_linha_fifa21.ipynb](fifa21/notebooks/jogadores_linha_fifa21.ipynb) | distribuições dos jogadores de linha do FIFA 21 |
 | [manipulacao_fifa21.ipynb](fifa21/notebooks/manipulacao_fifa21.ipynb) | conversão, limpeza e preparação do FIFA 21 para modelagem |
 | [manipulacao_goleiros_fifa21.ipynb](fifa21/notebooks/manipulacao_goleiros_fifa21.ipynb) | preparação dos goleiros do FIFA 21 para modelagem |
+| [manipulacao_jogadores_linha_fifa21.ipynb](fifa21/notebooks/manipulacao_jogadores_linha_fifa21.ipynb) | preparação dos jogadores de linha do FIFA 21 para modelagem |
 | [distribuicao_dados.ipynb](student_depression/notebooks/distribuicao_dados.ipynb) | distribuições do Student Depression Detection Dataset |
 
 O CSV do Student Depression não está no repositório. Para rodar o notebook, coloque-o em `student_depression/data/Student_Depression_Dataset.csv`.
